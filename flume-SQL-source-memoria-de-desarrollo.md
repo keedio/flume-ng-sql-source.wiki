@@ -12,3 +12,9 @@
 
 * 	subido a github y fork al proyecto original de Marcelo.
 * Modificado para drivers además de mysql
+
+
+### # notas para configuración del agente para sqlserver:
+
+el componente "nombre de tabla" un agente cuya fuente es una bbdd sqlserver debe ser especificado como la cadena NOMBREBASESDATOS.dbo.NOMBRETABLA
+ejemplo: agent.sources.sqlserver1.table = TESTDB.dbo.testTable
