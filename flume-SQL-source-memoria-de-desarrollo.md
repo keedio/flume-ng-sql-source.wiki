@@ -20,3 +20,9 @@ el componente "nombre de tabla" un agente cuya fuente es una bbdd sqlserver debe
 ejemplo: agent.sources.sqlserver1.table = TESTDB.dbo.testTable
 
 Pruebas de carga en servidor sqlserver realizadas.
+
+### # notas para configuración del agente para oracle:
+nota: más específicamente las pruebas se ha hecho sobre oracle express 11g
+cadena de conexión para el agente:
+jdbc:oracle:thin:@servername:1521/databaseDB
+
