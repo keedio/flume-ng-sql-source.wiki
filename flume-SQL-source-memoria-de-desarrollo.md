@@ -18,3 +18,5 @@
 
 el componente "nombre de tabla" un agente cuya fuente es una bbdd sqlserver debe ser especificado como la cadena NOMBREBASESDATOS.dbo.NOMBRETABLA
 ejemplo: agent.sources.sqlserver1.table = TESTDB.dbo.testTable
+
+Pruebas de carga en servidor sqlserver realizadas.
