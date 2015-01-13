@@ -25,4 +25,6 @@ Pruebas de carga en servidor sqlserver realizadas.
 nota: más específicamente las pruebas se ha hecho sobre oracle express 11g
 cadena de conexión para el agente:
 jdbc:oracle:thin:@servername:1521/databaseDB
+pruebas ok sobre bbdd oracle en windows 2008 r2
+
 
